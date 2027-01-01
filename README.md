@@ -4,13 +4,14 @@ This repository is a fork of [RbBobby/aqa_tests_starter](https://github.com/RbBo
 
 ## My contributions - Julia Sidorova
 
-The following pull requests were authored by me and merged into the upstream project:
+These **9 pull requests** were authored by me and merged into the upstream project ([filtered upstream list](https://github.com/RbBobby/aqa_tests_starter/pulls?q=is%3Apr+is%3Amerged+author%3AJulSid58)):
 
 | Contribution | Evidence |
 | --- | --- |
 | API services, HTTP client, fixtures, product checks and Allure reporting | [PR #2](https://github.com/RbBobby/aqa_tests_starter/pull/2), [PR #3](https://github.com/RbBobby/aqa_tests_starter/pull/3) |
 | User API tests and negative login scenarios | [PR #6](https://github.com/RbBobby/aqa_tests_starter/pull/6) |
 | Pydantic models and product response validation | [PR #7](https://github.com/RbBobby/aqa_tests_starter/pull/7) |
+| GitHub Actions CI workflow additions and improvements | [PR #8](https://github.com/RbBobby/aqa_tests_starter/pull/8), [PR #9](https://github.com/RbBobby/aqa_tests_starter/pull/9) |
 | Selenium product search and CI configuration | [PR #10](https://github.com/RbBobby/aqa_tests_starter/pull/10) |
 | Playwright Page Objects, search tests and Selenium Edge support | [PR #11](https://github.com/RbBobby/aqa_tests_starter/pull/11) |
 | Duplicate detection algorithms and expanded UI search tests | [PR #12](https://github.com/RbBobby/aqa_tests_starter/pull/12) |
